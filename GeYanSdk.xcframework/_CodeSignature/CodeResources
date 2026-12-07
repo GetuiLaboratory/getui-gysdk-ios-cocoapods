@@ -6,11 +6,11 @@
 	<dict>
 		<key>ios-arm64/GeYanSdk.framework/GeYanSdk</key>
 		<data>
-		4s4A6voEI/UC0/Gzq9e+sKUAAtM=
+		PazO205y1QY8WJ6Q+TyPg0FHP68=
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/Headers/GeYanSdk.h</key>
 		<data>
-		wYRikXawEM70Jr+0txql1RqPft0=
+		Ce85VUKOt29zmEvKNxUbZK6/s9U=
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/Headers/GyAuthPrivacyItem.h</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/Info.plist</key>
 		<data>
-		ytrvG5OLrRTyGxeKSwFMDvM0oMQ=
+		2djNXEZeNBd5AfvwZiy82kKRoCg=
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/Modules/module.modulemap</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		aY5is5HXk3Iwv/yNtIi6EOMe2mc=
+		uQBBJJSQUM6FvC+Gm05uBWpbXC0=
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -50,23 +50,23 @@
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		mMyGrqTid71oGkmZff02efrj8rg=
+		YpV6CYZWR4GwWaNJr34eVIAV+AA=
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeResources</key>
 		<data>
-		UWYlom53hoRb9wPfX7JNRQ7v3xI=
+		idbjEkrZGq/a01+jgRrLrRnnOUc=
 		</data>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeSignature</key>
 		<data>
-		TTFDdHP3DATH+AlIAgUTxJ6mjWA=
+		hJy0Ry3lVXzwRyBfFbe4oAk/FLw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/GeYanSdk</key>
 		<data>
-		w9qPVQ6MHRECylAqD3MPPM/nGss=
+		8e5eAILAEFC52079o1QokJLUA9E=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/Headers/GeYanSdk.h</key>
 		<data>
-		wYRikXawEM70Jr+0txql1RqPft0=
+		Ce85VUKOt29zmEvKNxUbZK6/s9U=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/Headers/GyAuthPrivacyItem.h</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/Info.plist</key>
 		<data>
-		LH9fM/9aq9VIb1fPExDGe8kOuB4=
+		Jld/Y9a2eXP2oMBQyOgasXOMiHU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/Modules/module.modulemap</key>
 		<data>
@@ -98,7 +98,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		ahpMXBGNUPEuUKoubTap2YAuk2I=
+		dvWaeWUKfSHox9bf8Oc3DCQMtxU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -106,15 +106,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		p759qKcE8boTeCQ8VHNNXnUu5yM=
+		ALneXjBvPY9VA9IT1a3APvnS4gg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Xzl2t7uQmCBbChJEh3K4DFTEP8E=
+		5rd9RePFauSzl/HHwt7Ai09WhaY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeSignature</key>
 		<data>
-		3VJkKFnUX60ccvEPzkJ6jh0Gnr4=
+		Cg+QDqEfMEKjzwGWAK7As8PamwQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -123,22 +123,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4s4A6voEI/UC0/Gzq9e+sKUAAtM=
+			PazO205y1QY8WJ6Q+TyPg0FHP68=
 			</data>
 			<key>hash2</key>
 			<data>
-			GlTv47IMOc8rnbuzrhzmBalESX21mt0k3c5IylCdoVs=
+			NemGf4fj9F6yEqjOBymVLx+0xWR4WdSSkk2L87IavQE=
 			</data>
 		</dict>
 		<key>ios-arm64/GeYanSdk.framework/Headers/GeYanSdk.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			wYRikXawEM70Jr+0txql1RqPft0=
+			Ce85VUKOt29zmEvKNxUbZK6/s9U=
 			</data>
 			<key>hash2</key>
 			<data>
-			A263cQdlH9DkRBqTUOFuttbB0y9jXj+DIoCmniFKsFM=
+			5IhrcABeFtJf9oZQDMBVxxgBByZpSpCb4YAwWn0yV58=
 			</data>
 		</dict>
 		<key>ios-arm64/GeYanSdk.framework/Headers/GyAuthPrivacyItem.h</key>
@@ -189,11 +189,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ytrvG5OLrRTyGxeKSwFMDvM0oMQ=
+			2djNXEZeNBd5AfvwZiy82kKRoCg=
 			</data>
 			<key>hash2</key>
 			<data>
-			XThRN1QQUunNmUqqPPS/SZTol46wA8+tiXpf8MxBFVc=
+			3S7Q7tPvfU8/eSCLlj9CmBZ0tWwisS6hTUJeMAy3XRE=
 			</data>
 		</dict>
 		<key>ios-arm64/GeYanSdk.framework/Modules/module.modulemap</key>
@@ -222,11 +222,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			aY5is5HXk3Iwv/yNtIi6EOMe2mc=
+			uQBBJJSQUM6FvC+Gm05uBWpbXC0=
 			</data>
 			<key>hash2</key>
 			<data>
-			kWYKv9lO/QsvPT7a62xlKlQVE4vERmpwgUyeL5OIz48=
+			BQWNQAyGJlFe01nAgf2GmWLhjn070k5VJNB+1/yNobw=
 			</data>
 		</dict>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeRequirements</key>
@@ -244,55 +244,55 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			mMyGrqTid71oGkmZff02efrj8rg=
+			YpV6CYZWR4GwWaNJr34eVIAV+AA=
 			</data>
 			<key>hash2</key>
 			<data>
-			gfdbau0KgCI4bSzJlBTIBAovufmoGkds01Emir8Puzg=
+			ctscuz26K7WxQdpdUFlF710ts9tJ0WXUpY9wIWqOt8s=
 			</data>
 		</dict>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			UWYlom53hoRb9wPfX7JNRQ7v3xI=
+			idbjEkrZGq/a01+jgRrLrRnnOUc=
 			</data>
 			<key>hash2</key>
 			<data>
-			x1CxWjRDI2RO8JaL7dxf7JyiLmB5yV6QRpxnhwsmL2Y=
+			3R9RHF4N1+QZTGfle+GHdiMi2HUT5xfKARmW8z7OBA8=
 			</data>
 		</dict>
 		<key>ios-arm64/GeYanSdk.framework/_CodeSignature/CodeSignature</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			TTFDdHP3DATH+AlIAgUTxJ6mjWA=
+			hJy0Ry3lVXzwRyBfFbe4oAk/FLw=
 			</data>
 			<key>hash2</key>
 			<data>
-			tw0KESUV5MDXao7WLstG5Rwu/JDlMPtm2unyZzUPyWI=
+			2UmoLLtWz8wZCB5zl1C16WlIhcDP8CRjk6NcRiEhz94=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/GeYanSdk</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			w9qPVQ6MHRECylAqD3MPPM/nGss=
+			8e5eAILAEFC52079o1QokJLUA9E=
 			</data>
 			<key>hash2</key>
 			<data>
-			ODoxMBD5fRui7DxcQjwzgpjY2YeEydfY2QpXyedEKAs=
+			LXPBu+3uGdovxamR4hm08mWCauP4Jlt4UTXY7X6URBw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/Headers/GeYanSdk.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			wYRikXawEM70Jr+0txql1RqPft0=
+			Ce85VUKOt29zmEvKNxUbZK6/s9U=
 			</data>
 			<key>hash2</key>
 			<data>
-			A263cQdlH9DkRBqTUOFuttbB0y9jXj+DIoCmniFKsFM=
+			5IhrcABeFtJf9oZQDMBVxxgBByZpSpCb4YAwWn0yV58=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/Headers/GyAuthPrivacyItem.h</key>
@@ -343,11 +343,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			LH9fM/9aq9VIb1fPExDGe8kOuB4=
+			Jld/Y9a2eXP2oMBQyOgasXOMiHU=
 			</data>
 			<key>hash2</key>
 			<data>
-			TJQl+QhYThIkk5hRE/AQB/sms7LrXUKj7A3jFJzpCXY=
+			lLC78m/aBFa4Mp1xjlsBz7Y8AyZ91JyYXZ49xtznUtQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/Modules/module.modulemap</key>
@@ -376,11 +376,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ahpMXBGNUPEuUKoubTap2YAuk2I=
+			dvWaeWUKfSHox9bf8Oc3DCQMtxU=
 			</data>
 			<key>hash2</key>
 			<data>
-			3g5CiOQhopkDORTd0xgdch4ifmkV2OxPPU0+N2CqyzU=
+			Tiu7o+VFsldF2Lrn4oPIaepJ9zsmd0rs4L55QSMi4lw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeRequirements</key>
@@ -398,33 +398,33 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			p759qKcE8boTeCQ8VHNNXnUu5yM=
+			ALneXjBvPY9VA9IT1a3APvnS4gg=
 			</data>
 			<key>hash2</key>
 			<data>
-			UDmuePilBvdftoyepy55K5ByhevtIaHf18XeIGU6zz8=
+			3jFmDNwwdn35lTzX0CSejfbHZGN0WNfJFCsbl69xcTg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Xzl2t7uQmCBbChJEh3K4DFTEP8E=
+			5rd9RePFauSzl/HHwt7Ai09WhaY=
 			</data>
 			<key>hash2</key>
 			<data>
-			lWbtaTjE2k3xsIGu31DY8is3VUTg2K/eA5GdBlj2few=
+			3btJPP5e+O3W5zxLfM4DsUNjEasOqR4oUzscsHIy2W8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/GeYanSdk.framework/_CodeSignature/CodeSignature</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			3VJkKFnUX60ccvEPzkJ6jh0Gnr4=
+			Cg+QDqEfMEKjzwGWAK7As8PamwQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			vP8Mum0ZaNse8OyTvkE0/qViJEfecmOHdhO+IYNET4w=
+			1LqdB+LJREPs9bvouxej7ARuxDBz9gZQne24Gw3kHac=
 			</data>
 		</dict>
 	</dict>
