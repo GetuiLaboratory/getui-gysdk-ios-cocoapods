@@ -18,7 +18,6 @@ let package = Package(
             name: "GYSDK",
             dependencies: [
                 "GeYanSdk",
-                "ZXSDK",
                 .product(name: "GTCommonSDK", package: "getui-gtcsdk-ios-cocoapods")
             ],
             linkerSettings: [
@@ -35,7 +34,6 @@ let package = Package(
                 .linkedLibrary("resolv")
             ]
         ),
-        .binaryTarget(name: "GeYanSdk", path: "GeYanSdk.xcframework"),
-        .binaryTarget(name: "ZXSDK", path: "Dependencies/ZXSDK.xcframework")
+        .binaryTarget(name: "GeYanSdk", path: "GeYanSdk.xcframework")
     ]
 )
