@@ -10,7 +10,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/GetuiLaboratory/getui-gtcsdk-ios-cocoapods.git",
-            .revision("286b4a61f2d2e6f94dd23502ad96aa9cce04e7dc")
+            .branch("main")
         )
     ],
     targets: [

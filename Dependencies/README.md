@@ -6,5 +6,5 @@ This previously bundled copy is not referenced by Package.swift.
 GYSDK depends on the remote GTCommonSDK product. Any ZXSDK dependency
 required by GTCommonSDK belongs in the GTCommonSDK package.
 
-GTCommonSDK is fetched directly from its GitHub repository at the revision
-corresponding to version 3.2.7.0; its binaries are not duplicated here.
+GTCommonSDK is fetched directly from the main branch of its GitHub
+repository; its binaries are not duplicated here.
